@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Onyinyechi
 
-<!--
-**Onyinye234/Onyinye234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Student** | 💻 **Backend Developer (Python & Flask)**  
+🌱 Learning full stack development step by step | 🚀 Building cool projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+- **Languages:** Python, Javascript (learning) 
+- **Frameworks:** Flask, Bootstrap (beginner)  
+- **Databases:** SQLite, MySQL (learning)  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+## 📌 Featured Projects
+- 📝 **Flask Note Pad** – A personal note-taking web app
+- ✅ **Flask To-do app** – Web app for managing tasks 
+- 🔢 **Inventory CLI** – CLI application for keeping stock and calculatig profit
+
+---
+
+## 🌟 What I’m Working On
+- Building my skills in **backend development with Flask & Django**  
+- Exploring **APIs, databases, and authentication systems**  
+- Practicing clean code, Git/GitHub, and software engineering best practices  
+
+---
+
+## 📫 Connect With Me
+- ✉️ Email: ayituonyiyechi@gmail.com
+- 🌍 Location: Lagos, Nigeria  
+
+⭐️ *I’m always open to collaborations, learning opportunities, and building exciting projects!*  
+
+
